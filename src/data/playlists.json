@@ -7,9 +7,9 @@
       "title": "Boostez votre productivité avec l'IA",
       "description": "Explorez comment l'intelligence artificielle peut transformer votre quotidien professionnel et personnel, en optimisant vos tâches et en libérant votre potentiel créatif.",
       "intro": "Découvrez comment l'IA peut devenir votre alliée ultime pour une productivité accrue. Cette sélection d'articles vous guide à travers les outils les plus performants, des assistants personnels aux solutions open-source, en passant par des formations dédiées. Apprenez à maîtriser les dernières innovations pour simplifier vos processus, innover dans vos projets et gagner un temps précieux au quotidien.",
-      "articleCount": 162,
+      "articleCount": 163,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-11-26T18:00:32.000Z",
+      "lastPub": "2026-11-30T17:00:13.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
@@ -172,7 +172,8 @@
         "2026-11-18-unefille-ia-simuler-des-clients-avec-claude-pour-tester-votre-idee-de-bu",
         "2026-11-20-unefille-ia-choisir-une-ia-locale-pour-votre-pc-guide-par-carte-graphiqu",
         "2026-11-25-unefille-ia-transformer-claude-en-application-de-bureau",
-        "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil"
+        "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
+        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq"
       ]
     },
     {
@@ -294,9 +295,9 @@
       "title": "L'IA au service de la création de contenu",
       "description": "Explorez comment l'intelligence artificielle révolutionne la production de contenu, de la rédaction à la génération d'images et d'animations.",
       "intro": "Découvrez comment l'IA devient un allié indispensable pour les créateurs. Cette playlist explore les multiples facettes de la création de contenu assistée par IA, des outils pratiques aux réflexions sur l'authenticité. Apprenez à exploiter le potentiel des modèles comme Claude AI et Gemma pour booster votre productivité et innover dans vos projets créatifs.",
-      "articleCount": 88,
+      "articleCount": 89,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-11-26T18:00:32.000Z",
+      "lastPub": "2026-11-30T17:00:13.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
@@ -385,7 +386,8 @@
         "2026-11-09-unefille-ia-la-retro-ingenierie-revele-les-modeles-dia-caches-dans-tikto",
         "2026-11-11-unefille-ia-claude-fable-52-des-creations-ia-bluffantes",
         "2026-11-24-unefille-ia-generer-des-videos-ugc-realistes-avec-claude-et-arcads",
-        "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil"
+        "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
+        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq"
       ]
     },
     {
@@ -394,9 +396,9 @@
       "title": "Automatisation : Boostez votre productivité avec l'IA",
       "description": "Découvrez comment l'IA peut transformer vos tâches quotidiennes et professionnelles, de la création de contenu à la gestion d'entreprise.",
       "intro": "Cette sélection d'articles explore l'automatisation sous toutes ses formes grâce à l'intelligence artificielle. Vous y trouverez des guides pratiques pour créer vos propres agents IA, des astuces pour optimiser votre productivité et des stratégies pour intégrer ces outils innovants dans votre business. Apprenez à déléguer vos tâches répétitives et à vous concentrer sur l'essentiel.",
-      "articleCount": 87,
+      "articleCount": 88,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-11-25T20:57:09.000Z",
+      "lastPub": "2026-11-30T17:00:13.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-08-yassine-sdiri-creez-votre-premier-agent-ia-vocal-en-moins-de-48-minutes",
@@ -484,7 +486,8 @@
         "2026-11-19-unefille-ia-une-ia-publique-utilisee-pour-attaquer-la-commission-europee",
         "2026-11-20-unefille-ia-choisir-une-ia-locale-pour-votre-pc-guide-par-carte-graphiqu",
         "2026-11-24-unefille-ia-generer-des-videos-ugc-realistes-avec-claude-et-arcads",
-        "2026-11-25-unefille-ia-transformer-claude-en-application-de-bureau"
+        "2026-11-25-unefille-ia-transformer-claude-en-application-de-bureau",
+        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq"
       ]
     },
     {
@@ -641,9 +644,9 @@
       "title": "Développement IA : Maîtriser les outils et les pratiques",
       "description": "Explorez les fondamentaux et les applications avancées de l'IA pour le développement, de l'installation des outils à la création d'applications innovantes.",
       "intro": "Cette playlist vous guide à travers les multiples facettes du développement avec l'IA. Vous y découvrirez comment installer et maîtriser des outils comme Claude Code, explorer des applications concrètes allant de la création de sites web au design d'interfaces, et optimiser votre productivité. Des astuces pratiques aux stratégies pour réinventer votre business, ces articles forment un parcours complet pour devenir un acteur clé de l'IA.",
-      "articleCount": 56,
+      "articleCount": 57,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-11-26T18:00:32.000Z",
+      "lastPub": "2026-11-30T17:00:13.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-08-unefille-ia-claude-code-une-formation-gratuite-pour-maitriser-lia-sur-vo",
@@ -700,7 +703,8 @@
         "2026-11-15-yassine-sdiri-ia-locale-les-options-pour-lexecuter-chez-soi",
         "2026-11-17-shubham-sharma-ia-quand-lenthousiasme-initial-rencontre-la-realite-des-risq",
         "2026-11-25-unefille-ia-transformer-claude-en-application-de-bureau",
-        "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil"
+        "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
+        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq"
       ]
     },
     {
@@ -1442,6 +1446,27 @@
       ]
     },
     {
+      "id": "no-code",
+      "label": "No-code",
+      "title": "No-code",
+      "description": "",
+      "intro": "",
+      "articleCount": 9,
+      "firstPub": "2026-05-11T15:22:35.000Z",
+      "lastPub": "2026-11-30T17:00:13.000Z",
+      "articleSlugs": [
+        "2026-05-11-unefille-ia-creer-une-application-simple-avec-lia-sans-coder",
+        "2026-05-17-yassine-sdiri-maitriser-lia-sans-coder-guide-complet-pour-les-entrepreneur",
+        "2026-06-08-unefille-ia-lia-pour-transformer-les-idees-de-startups-en-projets-concre",
+        "2026-07-10-shubham-sharma-claude-code-le-guide-complet-pour-les-non-developpeurs",
+        "2026-08-17-unefille-ia-les-meilleurs-outils-ia-pour-creer-sans-coder",
+        "2026-09-08-unefille-ia-creez-votre-site-web-avec-une-ia-genereuse-en-credits-gratui",
+        "2026-09-17-shubham-sharma-codex-creez-sites-apps-et-automatisations-sans-coder",
+        "2026-11-03-shubham-sharma-gratuite-de-calendly-et-docusign-avec-des-alternatives-open-",
+        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq"
+      ]
+    },
+    {
       "id": "audio-voix",
       "label": "Audio & voix",
       "title": "IA et la Voix : Création et Contrôle",
@@ -1459,26 +1484,6 @@
         "2026-08-21-unefille-ia-exploiter-chatgpt-pour-le-traitement-audio",
         "2026-08-23-yassine-sdiri-12-outils-ia-gratuits-de-google-pour-booster-votre-productiv",
         "2026-10-17-unefille-ia-accedez-a-des-ia-gratuites-utilisables-sur-mobile"
-      ]
-    },
-    {
-      "id": "no-code",
-      "label": "No-code",
-      "title": "No-code",
-      "description": "",
-      "intro": "",
-      "articleCount": 8,
-      "firstPub": "2026-05-11T15:22:35.000Z",
-      "lastPub": "2026-11-03T14:25:52.000Z",
-      "articleSlugs": [
-        "2026-05-11-unefille-ia-creer-une-application-simple-avec-lia-sans-coder",
-        "2026-05-17-yassine-sdiri-maitriser-lia-sans-coder-guide-complet-pour-les-entrepreneur",
-        "2026-06-08-unefille-ia-lia-pour-transformer-les-idees-de-startups-en-projets-concre",
-        "2026-07-10-shubham-sharma-claude-code-le-guide-complet-pour-les-non-developpeurs",
-        "2026-08-17-unefille-ia-les-meilleurs-outils-ia-pour-creer-sans-coder",
-        "2026-09-08-unefille-ia-creez-votre-site-web-avec-une-ia-genereuse-en-credits-gratui",
-        "2026-09-17-shubham-sharma-codex-creez-sites-apps-et-automatisations-sans-coder",
-        "2026-11-03-shubham-sharma-gratuite-de-calendly-et-docusign-avec-des-alternatives-open-"
       ]
     },
     {
