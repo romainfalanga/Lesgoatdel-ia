@@ -7,9 +7,9 @@
       "title": "Boostez votre productivité avec l'IA",
       "description": "Explorez comment l'intelligence artificielle peut transformer votre quotidien professionnel et personnel, en optimisant vos tâches et en libérant votre potentiel créatif.",
       "intro": "Découvrez comment l'IA peut devenir votre alliée ultime pour une productivité accrue. Cette sélection d'articles vous guide à travers les outils les plus performants, des assistants personnels aux solutions open-source, en passant par des formations dédiées. Apprenez à maîtriser les dernières innovations pour simplifier vos processus, innover dans vos projets et gagner un temps précieux au quotidien.",
-      "articleCount": 163,
+      "articleCount": 164,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-11-30T17:00:13.000Z",
+      "lastPub": "2026-11-30T20:56:56.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
@@ -173,7 +173,8 @@
         "2026-11-20-unefille-ia-choisir-une-ia-locale-pour-votre-pc-guide-par-carte-graphiqu",
         "2026-11-25-unefille-ia-transformer-claude-en-application-de-bureau",
         "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
-        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq"
+        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq",
+        "2026-11-30-unefille-ia-google-cloud-propose-des-cours-gratuits-pour-maitriser-lia"
       ]
     },
     {
@@ -571,9 +572,9 @@
       "title": "L'IA au service de votre entreprise",
       "description": "Découvrez comment l'intelligence artificielle transforme le monde des affaires, de l'automatisation à la création de nouvelles opportunités.",
       "intro": "Explorez le potentiel de l'IA pour dynamiser votre business. Cette sélection d'articles vous guide à travers la création d'agents IA personnalisés, l'automatisation des tâches marketing et administratives, et l'exploitation des outils les plus performants pour innover et rester compétitif. Apprenez à maîtriser ces technologies, même sans expertise technique, pour réinventer votre stratégie d'entreprise.",
-      "articleCount": 61,
+      "articleCount": 62,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-11-24T19:00:24.000Z",
+      "lastPub": "2026-11-30T20:56:56.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-08-yassine-sdiri-creez-votre-premier-agent-ia-vocal-en-moins-de-48-minutes",
@@ -635,7 +636,8 @@
         "2026-11-08-yassine-sdiri-lia-pour-tous-un-parcours-dapprentissage-accelere",
         "2026-11-17-shubham-sharma-ia-quand-lenthousiasme-initial-rencontre-la-realite-des-risq",
         "2026-11-18-unefille-ia-simuler-des-clients-avec-claude-pour-tester-votre-idee-de-bu",
-        "2026-11-24-unefille-ia-generer-des-videos-ugc-realistes-avec-claude-et-arcads"
+        "2026-11-24-unefille-ia-generer-des-videos-ugc-realistes-avec-claude-et-arcads",
+        "2026-11-30-unefille-ia-google-cloud-propose-des-cours-gratuits-pour-maitriser-lia"
       ]
     },
     {
@@ -774,9 +776,9 @@
       "title": "Apprendre et maîtriser l'IA : Formations et tutoriels",
       "description": "Découvrez les ressources essentielles pour comprendre, utiliser et maîtriser les outils d'intelligence artificielle, des bases aux applications avancées.",
       "intro": "Cette sélection vous guide pas à pas dans l'univers de l'IA. Vous y trouverez des formations gratuites et des tutoriels pour débutants, expliquant comment choisir, installer et utiliser efficacement les IA comme Claude et ChatGPT. Approfondissez vos connaissances sur les cas d'usage, la génération d'images, et même des applications spécifiques comme la santé animale, pour une maîtrise complète et progressive.",
-      "articleCount": 45,
+      "articleCount": 46,
       "firstPub": "2026-03-03T10:47:17.000Z",
-      "lastPub": "2026-11-18T16:10:55.000Z",
+      "lastPub": "2026-11-30T20:56:56.000Z",
       "articleSlugs": [
         "2026-03-03-unefille-ia-choisir-la-bonne-ia-gratuite-un-guide-pratique",
         "2026-03-06-unefille-ia-acceder-a-des-ia-gratuites-et-privees-les-solutions-open-sou",
@@ -822,7 +824,8 @@
         "2026-10-31-unefille-ia-un-programme-de-5-jours-pour-maitriser-les-bases-de-lia",
         "2026-11-03-shubham-sharma-gratuite-de-calendly-et-docusign-avec-des-alternatives-open-",
         "2026-11-08-yassine-sdiri-lia-pour-tous-un-parcours-dapprentissage-accelere",
-        "2026-11-18-unefille-ia-simuler-des-clients-avec-claude-pour-tester-votre-idee-de-bu"
+        "2026-11-18-unefille-ia-simuler-des-clients-avec-claude-pour-tester-votre-idee-de-bu",
+        "2026-11-30-unefille-ia-google-cloud-propose-des-cours-gratuits-pour-maitriser-lia"
       ]
     },
     {
@@ -1379,6 +1382,29 @@
       ]
     },
     {
+      "id": "ia-education",
+      "label": "IA & éducation",
+      "title": "L'IA au service de l'éducation et de la formation",
+      "description": "Explorez comment l'intelligence artificielle révolutionne l'apprentissage, la recherche et les nouvelles formes d'éducation, ouvrant des perspectives inédites pour les étudiants et les professionnels.",
+      "intro": "Découvrez comment l'IA transforme le paysage éducatif. Des outils pour simplifier la recherche académique aux avatars virtuels qui financent des études, cette sélection explore les multiples facettes de l'IA dans l'apprentissage. Apprenez à optimiser votre travail et à anticiper les compétences de demain grâce à ces articles complémentaires.",
+      "articleCount": 11,
+      "firstPub": "2026-03-11T17:02:03.000Z",
+      "lastPub": "2026-11-30T20:56:56.000Z",
+      "articleSlugs": [
+        "2026-03-11-unefille-ia-simplifiez-la-lecture-de-documents-de-recherche-avec-lia",
+        "2026-04-01-estherium-estherium-lia-derriere-lavatar-une-revelation-sur-tiktok",
+        "2026-05-05-unefille-ia-ia-un-nouvel-outil-pour-la-redaction-de-memoires-et-theses",
+        "2026-05-06-unefille-ia-une-influenceuse-virtuelle-permet-de-financer-des-etudes-de-",
+        "2026-05-18-unefille-ia-lavenir-du-travail-a-lere-de-lia-deux-profils-cles",
+        "2026-05-29-unefille-ia-optimisez-votre-travail-avec-les-cas-dusage-de-claude",
+        "2026-06-16-estherium-lia-au-dela-de-la-creation-une-revolution-pour-letude",
+        "2026-07-25-unefille-ia-une-nouvelle-ia-pour-pratiquer-son-anglais-a-loral",
+        "2026-08-13-unefille-ia-creez-des-livres-personnalises-pour-enfants-avec-lia",
+        "2026-11-04-yassine-sdiri-grokbot-lia-qui-redefinit-les-interactions-en-2027",
+        "2026-11-30-unefille-ia-google-cloud-propose-des-cours-gratuits-pour-maitriser-lia"
+      ]
+    },
+    {
       "id": "regulation",
       "label": "Régulation & législation",
       "title": "IA : cadre légal et implications sociétales",
@@ -1399,28 +1425,6 @@
         "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
         "2026-11-13-estherium-essai-dun-vehicule-autonome-lexperience-waymo",
         "2026-11-17-shubham-sharma-ia-quand-lenthousiasme-initial-rencontre-la-realite-des-risq"
-      ]
-    },
-    {
-      "id": "ia-education",
-      "label": "IA & éducation",
-      "title": "L'IA au service de l'éducation et de la formation",
-      "description": "Explorez comment l'intelligence artificielle révolutionne l'apprentissage, la recherche et les nouvelles formes d'éducation, ouvrant des perspectives inédites pour les étudiants et les professionnels.",
-      "intro": "Découvrez comment l'IA transforme le paysage éducatif. Des outils pour simplifier la recherche académique aux avatars virtuels qui financent des études, cette sélection explore les multiples facettes de l'IA dans l'apprentissage. Apprenez à optimiser votre travail et à anticiper les compétences de demain grâce à ces articles complémentaires.",
-      "articleCount": 10,
-      "firstPub": "2026-03-11T17:02:03.000Z",
-      "lastPub": "2026-11-04T16:00:12.000Z",
-      "articleSlugs": [
-        "2026-03-11-unefille-ia-simplifiez-la-lecture-de-documents-de-recherche-avec-lia",
-        "2026-04-01-estherium-estherium-lia-derriere-lavatar-une-revelation-sur-tiktok",
-        "2026-05-05-unefille-ia-ia-un-nouvel-outil-pour-la-redaction-de-memoires-et-theses",
-        "2026-05-06-unefille-ia-une-influenceuse-virtuelle-permet-de-financer-des-etudes-de-",
-        "2026-05-18-unefille-ia-lavenir-du-travail-a-lere-de-lia-deux-profils-cles",
-        "2026-05-29-unefille-ia-optimisez-votre-travail-avec-les-cas-dusage-de-claude",
-        "2026-06-16-estherium-lia-au-dela-de-la-creation-une-revolution-pour-letude",
-        "2026-07-25-unefille-ia-une-nouvelle-ia-pour-pratiquer-son-anglais-a-loral",
-        "2026-08-13-unefille-ia-creez-des-livres-personnalises-pour-enfants-avec-lia",
-        "2026-11-04-yassine-sdiri-grokbot-lia-qui-redefinit-les-interactions-en-2027"
       ]
     },
     {
