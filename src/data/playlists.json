@@ -7,9 +7,9 @@
       "title": "Boostez votre productivité avec l'IA",
       "description": "Explorez comment l'intelligence artificielle peut transformer votre quotidien professionnel et personnel, en optimisant vos tâches et en libérant votre potentiel créatif.",
       "intro": "Découvrez comment l'IA peut devenir votre alliée ultime pour une productivité accrue. Cette sélection d'articles vous guide à travers les outils les plus performants, des assistants personnels aux solutions open-source, en passant par des formations dédiées. Apprenez à maîtriser les dernières innovations pour simplifier vos processus, innover dans vos projets et gagner un temps précieux au quotidien.",
-      "articleCount": 166,
+      "articleCount": 167,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-12-03T22:20:33.000Z",
+      "lastPub": "2026-12-04T19:17:45.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
@@ -176,7 +176,8 @@
         "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq",
         "2026-11-30-unefille-ia-google-cloud-propose-des-cours-gratuits-pour-maitriser-lia",
         "2026-12-02-shubham-sharma-nod-le-nouvel-agent-ia-open-source-qui-defie-la-concurrence",
-        "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures"
+        "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures",
+        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm"
       ]
     },
     {
@@ -299,9 +300,9 @@
       "title": "Automatisation : Boostez votre productivité avec l'IA",
       "description": "Découvrez comment l'IA peut transformer vos tâches quotidiennes et professionnelles, de la création de contenu à la gestion d'entreprise.",
       "intro": "Cette sélection d'articles explore l'automatisation sous toutes ses formes grâce à l'intelligence artificielle. Vous y trouverez des guides pratiques pour créer vos propres agents IA, des astuces pour optimiser votre productivité et des stratégies pour intégrer ces outils innovants dans votre business. Apprenez à déléguer vos tâches répétitives et à vous concentrer sur l'essentiel.",
-      "articleCount": 90,
+      "articleCount": 91,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-12-03T22:20:33.000Z",
+      "lastPub": "2026-12-04T19:17:45.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-08-yassine-sdiri-creez-votre-premier-agent-ia-vocal-en-moins-de-48-minutes",
@@ -392,7 +393,8 @@
         "2026-11-25-unefille-ia-transformer-claude-en-application-de-bureau",
         "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq",
         "2026-12-02-shubham-sharma-nod-le-nouvel-agent-ia-open-source-qui-defie-la-concurrence",
-        "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures"
+        "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures",
+        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm"
       ]
     },
     {
@@ -784,9 +786,9 @@
       "title": "L'IA dans votre quotidien : comprendre et maîtriser",
       "description": "Explorez comment l'intelligence artificielle transforme nos vies, des réseaux sociaux à la recherche en ligne, et découvrez comment l'utiliser éthiquement et efficacement.",
       "intro": "Plongez au cœur de l'IA qui façonne notre quotidien. Cette sélection d'articles explore son intégration dans nos outils de recherche, nos interactions sociales et même notre vie privée. Découvrez les alternatives open-source, les enjeux d'authenticité et les astuces pour une utilisation éclairée de ces technologies en constante évolution.",
-      "articleCount": 47,
+      "articleCount": 48,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-12-02T21:19:05.000Z",
+      "lastPub": "2026-12-04T19:17:45.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
@@ -834,7 +836,8 @@
         "2026-11-20-unefille-ia-choisir-une-ia-locale-pour-votre-pc-guide-par-carte-graphiqu",
         "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
         "2026-12-02-shubham-sharma-nod-le-nouvel-agent-ia-open-source-qui-defie-la-concurrence",
-        "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n"
+        "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n",
+        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm"
       ]
     },
     {
@@ -1292,6 +1295,33 @@
       ]
     },
     {
+      "id": "chatbots",
+      "label": "Chatbots & assistants",
+      "title": "Chatbots & assistants",
+      "description": "",
+      "intro": "",
+      "articleCount": 15,
+      "firstPub": "2026-03-22T17:00:00.000Z",
+      "lastPub": "2026-12-04T19:17:45.000Z",
+      "articleSlugs": [
+        "2026-03-22-yassine-sdiri-comprendre-et-utiliser-claude-ai-guide-complet",
+        "2026-04-28-unefille-ia-choisir-la-bonne-ia-pour-automatiser-vos-taches",
+        "2026-05-06-estherium-rompre-avec-une-ia-quand-le-lien-devient-trop-fort",
+        "2026-05-08-unefille-ia-ia-le-dilemme-moral-entre-sauver-un-chaton-ou-un-voleur",
+        "2026-06-19-unefille-ia-distinguer-une-ia-dune-personne-reelle-les-indices-cles",
+        "2026-06-23-unefille-ia-un-agent-ia-pour-gerer-vos-appels-et-reservations",
+        "2026-07-03-unefille-ia-minimax-m3-le-modele-ia-chinois-a-cout-reduit",
+        "2026-07-21-unefille-ia-chine-kimi-k3-un-modele-ia-open-source-rivalisant-avec-les-l",
+        "2026-07-25-unefille-ia-une-nouvelle-ia-pour-pratiquer-son-anglais-a-loral",
+        "2026-07-27-unefille-ia-confidentialite-des-conversations-avec-les-ia-ce-que-vous-de",
+        "2026-09-21-shubham-sharma-jev-le-nouveau-modele-ia-qui-classe-a-grande-vitesse",
+        "2026-10-14-shubham-sharma-agents-ia-personnels-quels-usages-concrets-et-comment-les-se",
+        "2026-10-25-yassine-sdiri-agents-ia-comprendre-leur-utilite-et-leur-potentiel",
+        "2026-11-04-yassine-sdiri-grokbot-lia-qui-redefinit-les-interactions-en-2027",
+        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm"
+      ]
+    },
+    {
       "id": "multimodal",
       "label": "Multimodal",
       "title": "L'IA multimodale : au-delà des mots",
@@ -1316,32 +1346,6 @@
         "2026-11-09-unefille-ia-la-retro-ingenierie-revele-les-modeles-dia-caches-dans-tikto",
         "2026-11-13-estherium-essai-dun-vehicule-autonome-lexperience-waymo",
         "2026-11-25-estherium-rencontre-avec-iron-xpeng-un-apercu-des-robots-humanoides"
-      ]
-    },
-    {
-      "id": "chatbots",
-      "label": "Chatbots & assistants",
-      "title": "Chatbots & assistants",
-      "description": "",
-      "intro": "",
-      "articleCount": 14,
-      "firstPub": "2026-03-22T17:00:00.000Z",
-      "lastPub": "2026-11-04T16:00:12.000Z",
-      "articleSlugs": [
-        "2026-03-22-yassine-sdiri-comprendre-et-utiliser-claude-ai-guide-complet",
-        "2026-04-28-unefille-ia-choisir-la-bonne-ia-pour-automatiser-vos-taches",
-        "2026-05-06-estherium-rompre-avec-une-ia-quand-le-lien-devient-trop-fort",
-        "2026-05-08-unefille-ia-ia-le-dilemme-moral-entre-sauver-un-chaton-ou-un-voleur",
-        "2026-06-19-unefille-ia-distinguer-une-ia-dune-personne-reelle-les-indices-cles",
-        "2026-06-23-unefille-ia-un-agent-ia-pour-gerer-vos-appels-et-reservations",
-        "2026-07-03-unefille-ia-minimax-m3-le-modele-ia-chinois-a-cout-reduit",
-        "2026-07-21-unefille-ia-chine-kimi-k3-un-modele-ia-open-source-rivalisant-avec-les-l",
-        "2026-07-25-unefille-ia-une-nouvelle-ia-pour-pratiquer-son-anglais-a-loral",
-        "2026-07-27-unefille-ia-confidentialite-des-conversations-avec-les-ia-ce-que-vous-de",
-        "2026-09-21-shubham-sharma-jev-le-nouveau-modele-ia-qui-classe-a-grande-vitesse",
-        "2026-10-14-shubham-sharma-agents-ia-personnels-quels-usages-concrets-et-comment-les-se",
-        "2026-10-25-yassine-sdiri-agents-ia-comprendre-leur-utilite-et-leur-potentiel",
-        "2026-11-04-yassine-sdiri-grokbot-lia-qui-redefinit-les-interactions-en-2027"
       ]
     },
     {
