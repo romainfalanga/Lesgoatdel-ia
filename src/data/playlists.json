@@ -7,9 +7,9 @@
       "title": "Boostez votre productivité avec l'IA",
       "description": "Explorez comment l'intelligence artificielle peut transformer votre quotidien professionnel et personnel, en optimisant vos tâches et en libérant votre potentiel créatif.",
       "intro": "Découvrez comment l'IA peut devenir votre alliée ultime pour une productivité accrue. Cette sélection d'articles vous guide à travers les outils les plus performants, des assistants personnels aux solutions open-source, en passant par des formations dédiées. Apprenez à maîtriser les dernières innovations pour simplifier vos processus, innover dans vos projets et gagner un temps précieux au quotidien.",
-      "articleCount": 167,
+      "articleCount": 168,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-12-04T19:17:45.000Z",
+      "lastPub": "2026-12-05T19:50:22.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
@@ -177,7 +177,8 @@
         "2026-11-30-unefille-ia-google-cloud-propose-des-cours-gratuits-pour-maitriser-lia",
         "2026-12-02-shubham-sharma-nod-le-nouvel-agent-ia-open-source-qui-defie-la-concurrence",
         "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures",
-        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm"
+        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm",
+        "2026-12-05-unefille-ia-generer-son-recapitulatif-annuel-des-conversations-avec-chat"
       ]
     },
     {
@@ -403,9 +404,9 @@
       "title": "L'IA au service de la création de contenu",
       "description": "Explorez comment l'intelligence artificielle révolutionne la production de contenu, de la rédaction à la génération d'images et d'animations.",
       "intro": "Découvrez comment l'IA devient un allié indispensable pour les créateurs. Cette playlist explore les multiples facettes de la création de contenu assistée par IA, des outils pratiques aux réflexions sur l'authenticité. Apprenez à exploiter le potentiel des modèles comme Claude AI et Gemma pour booster votre productivité et innover dans vos projets créatifs.",
-      "articleCount": 89,
+      "articleCount": 90,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-11-30T17:00:13.000Z",
+      "lastPub": "2026-12-05T19:50:22.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
@@ -495,7 +496,8 @@
         "2026-11-11-unefille-ia-claude-fable-52-des-creations-ia-bluffantes",
         "2026-11-24-unefille-ia-generer-des-videos-ugc-realistes-avec-claude-et-arcads",
         "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
-        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq"
+        "2026-11-30-shubham-sharma-ameliorer-le-design-de-vos-applications-ia-outils-et-techniq",
+        "2026-12-05-unefille-ia-generer-son-recapitulatif-annuel-des-conversations-avec-chat"
       ]
     },
     {
@@ -724,9 +726,9 @@
       "title": "ChatGPT : Maîtriser l'outil et explorer ses possibilités",
       "description": "Plongez dans l'univers de ChatGPT avec ce guide complet, des astuces d'utilisation aux applications créatives et éthiques.",
       "intro": "Explorez les multiples facettes de ChatGPT, de la maîtrise des prompts à la génération d'images et de vidéos. Découvrez ses alternatives, ses usages inattendus et les réflexions éthiques qu'il soulève. Une série d'articles pour comprendre et exploiter pleinement le potentiel de cet outil d'IA révolutionnaire.",
-      "articleCount": 50,
+      "articleCount": 51,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-12-03T22:20:33.000Z",
+      "lastPub": "2026-12-05T19:50:22.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-05-unefille-ia-transition-vers-claude-une-alternative-pour-les-utilisateurs",
@@ -777,7 +779,8 @@
         "2026-10-31-unefille-ia-un-programme-de-5-jours-pour-maitriser-les-bases-de-lia",
         "2026-11-14-unefille-ia-vaincre-la-procrastination-avec-un-tableau-de-bord-de-vie-pe",
         "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
-        "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures"
+        "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures",
+        "2026-12-05-unefille-ia-generer-son-recapitulatif-annuel-des-conversations-avec-chat"
       ]
     },
     {
@@ -786,9 +789,9 @@
       "title": "L'IA dans votre quotidien : comprendre et maîtriser",
       "description": "Explorez comment l'intelligence artificielle transforme nos vies, des réseaux sociaux à la recherche en ligne, et découvrez comment l'utiliser éthiquement et efficacement.",
       "intro": "Plongez au cœur de l'IA qui façonne notre quotidien. Cette sélection d'articles explore son intégration dans nos outils de recherche, nos interactions sociales et même notre vie privée. Découvrez les alternatives open-source, les enjeux d'authenticité et les astuces pour une utilisation éclairée de ces technologies en constante évolution.",
-      "articleCount": 48,
+      "articleCount": 49,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-12-04T19:17:45.000Z",
+      "lastPub": "2026-12-05T19:50:22.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
@@ -837,7 +840,8 @@
         "2026-11-26-shubham-sharma-claude-vs-chatgpt-choisir-lia-adaptee-a-votre-profil",
         "2026-12-02-shubham-sharma-nod-le-nouvel-agent-ia-open-source-qui-defie-la-concurrence",
         "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n",
-        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm"
+        "2026-12-04-unefille-ia-centralisez-vos-outils-ia-avec-chatllm",
+        "2026-12-05-unefille-ia-generer-son-recapitulatif-annuel-des-conversations-avec-chat"
       ]
     },
     {
