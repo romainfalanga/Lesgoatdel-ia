@@ -3285,6 +3285,28 @@
       "reason": "Le titre et la description mentionnent des hashtags comme #agent, #muse, #meta, mais ne font aucune référence directe ou indirecte à l'intelligence artificielle. Le sujet principal n'est donc pas l'IA.",
       "publishedAt": "2026-12-08T21:04:26.000Z",
       "title": "Je vous présente Michel 😳 #agent #muse #meta "
+    },
+    "7717746105672338721": {
+      "seenAt": "2026-12-10T21:59:42.710Z",
+      "creator": "estherium",
+      "skipped": "not-ai",
+      "reason": "Le titre et la description mentionnent VEVO, la musique et les clips. Il n'y a aucune mention ou indication que l'intelligence artificielle soit le sujet principal de la vidéo.",
+      "publishedAt": "2026-12-10T18:36:42.000Z",
+      "title": "Repose en paix VEVO ✨ #vevo #musique #clip "
+    },
+    "7717461529872026919": {
+      "seenAt": "2026-12-10T21:59:51.797Z",
+      "creator": "unefille-ia",
+      "slug": "2026-12-10-unefille-ia-optimiser-vos-images-avec-des-codes-pour-ia-generative",
+      "title": "Optimiser vos images avec des codes pour IA générative",
+      "publishedAt": "2026-12-10T00:12:45.000Z"
+    },
+    "7717775849373617447": {
+      "seenAt": "2026-12-10T21:59:56.067Z",
+      "creator": "unefille-ia",
+      "slug": "2026-12-10-unefille-ia-automatisez-votre-prospection-avec-un-agent-ia-open-source",
+      "title": "Automatisez votre prospection avec un agent IA open source",
+      "publishedAt": "2026-12-10T20:32:06.000Z"
     }
   }
 }
