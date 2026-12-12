@@ -516,9 +516,9 @@
       "title": "Éthique & sécurité",
       "description": "",
       "intro": "",
-      "articleCount": 68,
+      "articleCount": 69,
       "firstPub": "2026-03-01T20:47:01.000Z",
-      "lastPub": "2026-12-09T17:46:38.000Z",
+      "lastPub": "2026-12-12T09:24:02.000Z",
       "articleSlugs": [
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
         "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
@@ -587,7 +587,8 @@
         "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n",
         "2026-12-08-shubham-sharma-n8n-lance-un-agent-ia-gratuit-et-open-source",
         "2026-12-08-shubham-sharma-ia-et-cerveau-maintenir-ses-competences-cognitives",
-        "2026-12-09-shubham-sharma-muse-de-meta-lagent-ia-qui-vous-connait-deja"
+        "2026-12-09-shubham-sharma-muse-de-meta-lagent-ia-qui-vous-connait-deja",
+        "2026-12-12-unefille-ia-legislation-ia-identite-verifiee-et-modeles-puissants-sous-s"
       ]
     },
     {
@@ -1029,9 +1030,9 @@
       "title": "IA Open Source : Liberté et Innovation",
       "description": "Explorez le monde des IA open source, des alternatives gratuites aux solutions éthiques et personnalisables, pour une révolution technologique accessible à tous.",
       "intro": "Découvrez la puissance des modèles d'IA open source, une alternative accessible et éthique aux géants technologiques. Cette sélection vous guide à travers les meilleures options gratuites, les solutions locales et les innovations qui redéfinissent le paysage de l'intelligence artificielle. Comprenez comment ces outils favorisent la transparence, la personnalisation et la souveraineté numérique.",
-      "articleCount": 31,
+      "articleCount": 32,
       "firstPub": "2026-03-03T10:47:17.000Z",
-      "lastPub": "2026-12-10T20:32:06.000Z",
+      "lastPub": "2026-12-12T09:24:02.000Z",
       "articleSlugs": [
         "2026-03-03-unefille-ia-choisir-la-bonne-ia-gratuite-un-guide-pratique",
         "2026-03-06-unefille-ia-acceder-a-des-ia-gratuites-et-privees-les-solutions-open-sou",
@@ -1063,7 +1064,8 @@
         "2026-11-20-unefille-ia-choisir-une-ia-locale-pour-votre-pc-guide-par-carte-graphiqu",
         "2026-12-02-shubham-sharma-nod-le-nouvel-agent-ia-open-source-qui-defie-la-concurrence",
         "2026-12-08-shubham-sharma-n8n-lance-un-agent-ia-gratuit-et-open-source",
-        "2026-12-10-unefille-ia-automatisez-votre-prospection-avec-un-agent-ia-open-source"
+        "2026-12-10-unefille-ia-automatisez-votre-prospection-avec-un-agent-ia-open-source",
+        "2026-12-12-unefille-ia-legislation-ia-identite-verifiee-et-modeles-puissants-sous-s"
       ]
     },
     {
@@ -1433,6 +1435,30 @@
       ]
     },
     {
+      "id": "regulation",
+      "label": "Régulation & législation",
+      "title": "IA : cadre légal et implications sociétales",
+      "description": "Explorez les enjeux de la régulation de l'IA, des décisions politiques aux risques pour l'identité individuelle.",
+      "intro": "Comment encadrer le développement fulgurant de l'intelligence artificielle ? Cette sélection aborde les tensions entre innovation et contrôle, illustrant les défis posés par les décisions gouvernementales et les menaces émergentes comme les deepfakes. Comprendre ces dynamiques est essentiel pour anticiper l'impact de l'IA sur nos sociétés.",
+      "articleCount": 12,
+      "firstPub": "2026-06-14T14:04:49.000Z",
+      "lastPub": "2026-12-12T09:24:02.000Z",
+      "articleSlugs": [
+        "2026-06-14-unefille-ia-ia-des-modeles-puissants-desactives-suite-a-des-pressions-go",
+        "2026-06-16-unefille-ia-la-france-reagit-aux-restrictions-americaines-sur-lacces-aux",
+        "2026-07-07-estherium-deepfakes-quand-lia-porte-atteinte-a-votre-identite",
+        "2026-07-20-unefille-ia-doctolib-et-lutilisation-de-vos-donnees-de-sante-pour-lia",
+        "2026-08-04-unefille-ia-anthropic-accuse-davoir-detruit-des-livres-pour-entrainer-se",
+        "2026-08-12-unefille-ia-claude-des-filigranes-invisibles-pour-lia-dans-lue",
+        "2026-10-21-unefille-ia-lia-va-bientot-marquer-ses-contenus-en-europe",
+        "2026-10-22-shubham-sharma-reinventer-les-applications-avec-lia-rea-promet-le-copier-co",
+        "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
+        "2026-11-13-estherium-essai-dun-vehicule-autonome-lexperience-waymo",
+        "2026-11-17-shubham-sharma-ia-quand-lenthousiasme-initial-rencontre-la-realite-des-risq",
+        "2026-12-12-unefille-ia-legislation-ia-identite-verifiee-et-modeles-puissants-sous-s"
+      ]
+    },
+    {
       "id": "ia-education",
       "label": "IA & éducation",
       "title": "L'IA au service de l'éducation et de la formation",
@@ -1476,29 +1502,6 @@
         "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
         "2026-11-10-shubham-sharma-lia-une-fausse-solution-qui-ralentit-votre-productivite",
         "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n"
-      ]
-    },
-    {
-      "id": "regulation",
-      "label": "Régulation & législation",
-      "title": "IA : cadre légal et implications sociétales",
-      "description": "Explorez les enjeux de la régulation de l'IA, des décisions politiques aux risques pour l'identité individuelle.",
-      "intro": "Comment encadrer le développement fulgurant de l'intelligence artificielle ? Cette sélection aborde les tensions entre innovation et contrôle, illustrant les défis posés par les décisions gouvernementales et les menaces émergentes comme les deepfakes. Comprendre ces dynamiques est essentiel pour anticiper l'impact de l'IA sur nos sociétés.",
-      "articleCount": 11,
-      "firstPub": "2026-06-14T14:04:49.000Z",
-      "lastPub": "2026-11-17T18:22:56.000Z",
-      "articleSlugs": [
-        "2026-06-14-unefille-ia-ia-des-modeles-puissants-desactives-suite-a-des-pressions-go",
-        "2026-06-16-unefille-ia-la-france-reagit-aux-restrictions-americaines-sur-lacces-aux",
-        "2026-07-07-estherium-deepfakes-quand-lia-porte-atteinte-a-votre-identite",
-        "2026-07-20-unefille-ia-doctolib-et-lutilisation-de-vos-donnees-de-sante-pour-lia",
-        "2026-08-04-unefille-ia-anthropic-accuse-davoir-detruit-des-livres-pour-entrainer-se",
-        "2026-08-12-unefille-ia-claude-des-filigranes-invisibles-pour-lia-dans-lue",
-        "2026-10-21-unefille-ia-lia-va-bientot-marquer-ses-contenus-en-europe",
-        "2026-10-22-shubham-sharma-reinventer-les-applications-avec-lia-rea-promet-le-copier-co",
-        "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
-        "2026-11-13-estherium-essai-dun-vehicule-autonome-lexperience-waymo",
-        "2026-11-17-shubham-sharma-ia-quand-lenthousiasme-initial-rencontre-la-realite-des-risq"
       ]
     },
     {
