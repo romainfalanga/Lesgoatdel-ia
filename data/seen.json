@@ -3322,6 +3322,22 @@
       "reason": "La vidéo aborde les métiers qui survivront à l'IA, mais l'IA n'est qu'un facteur parmi d'autres (économie, démographie, climat). Le sujet principal est l'évolution du marché du travail, pas l'IA elle-même.",
       "publishedAt": "2026-12-13T20:19:58.000Z",
       "title": "Les 2 types de personnes qui ont le plus de chances de survivre à l'I..."
+    },
+    "7719271822822214951": {
+      "seenAt": "2026-12-15T00:39:21.934Z",
+      "creator": "estherium",
+      "skipped": "not-ai",
+      "reason": "Le titre et la description font référence à des thèmes comme \"amoureuse\", \"netflix\" et \"noel\", qui n'ont aucun lien avec l'intelligence artificielle. L'IA n'est pas le sujet principal.",
+      "publishedAt": "2026-12-14T21:17:17.000Z",
+      "title": "Je suis tombée amoureuse 🫣 #netflix #noel "
+    },
+    "7719198323076287777": {
+      "seenAt": "2026-12-15T00:39:24.386Z",
+      "creator": "unefille-ia",
+      "skipped": "not-ai",
+      "reason": "La vidéo traite de la sécurité des mots de passe et des fuites de données, en utilisant des sites comme Have I Been Pwned. L'IA n'est pas le sujet principal, même si des outils de sécurité pourraient potentiellement en utiliser.",
+      "publishedAt": "2026-12-14T16:32:06.000Z",
+      "title": "Rappel de changer de mot de passe Pour tester, chechez \"abc news iden..."
     }
   }
 }
