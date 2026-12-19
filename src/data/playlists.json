@@ -7,9 +7,9 @@
       "title": "Boostez votre productivité avec l'IA",
       "description": "Explorez comment l'intelligence artificielle peut transformer votre quotidien professionnel et personnel, en optimisant vos tâches et en libérant votre potentiel créatif.",
       "intro": "Découvrez comment l'IA peut devenir votre alliée ultime pour une productivité accrue. Cette sélection d'articles vous guide à travers les outils les plus performants, des assistants personnels aux solutions open-source, en passant par des formations dédiées. Apprenez à maîtriser les dernières innovations pour simplifier vos processus, innover dans vos projets et gagner un temps précieux au quotidien.",
-      "articleCount": 174,
+      "articleCount": 175,
       "firstPub": "2026-03-01T16:00:00.000Z",
-      "lastPub": "2026-12-10T20:32:06.000Z",
+      "lastPub": "2026-12-18T20:35:14.000Z",
       "articleSlugs": [
         "2026-03-01-yassine-sdiri-openclaw-lassistant-ia-pour-les-entrepreneurs",
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
@@ -184,7 +184,8 @@
         "2026-12-08-shubham-sharma-ia-et-cerveau-maintenir-ses-competences-cognitives",
         "2026-12-09-shubham-sharma-muse-de-meta-lagent-ia-qui-vous-connait-deja",
         "2026-12-10-unefille-ia-optimiser-vos-images-avec-des-codes-pour-ia-generative",
-        "2026-12-10-unefille-ia-automatisez-votre-prospection-avec-un-agent-ia-open-source"
+        "2026-12-10-unefille-ia-automatisez-votre-prospection-avec-un-agent-ia-open-source",
+        "2026-12-18-estherium-lerreur-potentielle-avec-gpt-astra-63"
       ]
     },
     {
@@ -745,9 +746,9 @@
       "title": "ChatGPT : Maîtriser l'outil et explorer ses possibilités",
       "description": "Plongez dans l'univers de ChatGPT avec ce guide complet, des astuces d'utilisation aux applications créatives et éthiques.",
       "intro": "Explorez les multiples facettes de ChatGPT, de la maîtrise des prompts à la génération d'images et de vidéos. Découvrez ses alternatives, ses usages inattendus et les réflexions éthiques qu'il soulève. Une série d'articles pour comprendre et exploiter pleinement le potentiel de cet outil d'IA révolutionnaire.",
-      "articleCount": 53,
+      "articleCount": 54,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-12-08T16:00:23.000Z",
+      "lastPub": "2026-12-18T20:35:14.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-05-unefille-ia-transition-vers-claude-une-alternative-pour-les-utilisateurs",
@@ -801,7 +802,8 @@
         "2026-12-03-unefille-ia-creez-4-outils-ia-personnalises-en-moins-de-2-heures",
         "2026-12-05-unefille-ia-generer-son-recapitulatif-annuel-des-conversations-avec-chat",
         "2026-12-08-shubham-sharma-n8n-lance-un-agent-ia-gratuit-et-open-source",
-        "2026-12-08-shubham-sharma-ia-et-cerveau-maintenir-ses-competences-cognitives"
+        "2026-12-08-shubham-sharma-ia-et-cerveau-maintenir-ses-competences-cognitives",
+        "2026-12-18-estherium-lerreur-potentielle-avec-gpt-astra-63"
       ]
     },
     {
@@ -932,9 +934,9 @@
       "title": "Prompt engineering",
       "description": "",
       "intro": "",
-      "articleCount": 40,
+      "articleCount": 41,
       "firstPub": "2026-03-12T15:42:24.000Z",
-      "lastPub": "2026-11-27T17:01:35.000Z",
+      "lastPub": "2026-12-18T20:35:14.000Z",
       "articleSlugs": [
         "2026-03-12-unefille-ia-chatgpt-agent-trouvez-des-codes-de-reduction-automatiquement",
         "2026-03-30-unefille-ia-les-5-niveaux-dutilisation-de-lia-claude",
@@ -975,7 +977,8 @@
         "2026-10-14-unefille-ia-optimisez-vos-interactions-avec-chatgpt-grace-a-des-raccourc",
         "2026-10-18-unefille-ia-une-nouvelle-approche-pour-des-decisions-ia-plus-objectives",
         "2026-10-23-unefille-ia-optimiser-sa-tv-android-avec-un-prompt-ia-le-guide",
-        "2026-11-27-unefille-ia-lexplosion-de-lia-une-presentation-de-la-superintelligence"
+        "2026-11-27-unefille-ia-lexplosion-de-lia-une-presentation-de-la-superintelligence",
+        "2026-12-18-estherium-lerreur-potentielle-avec-gpt-astra-63"
       ]
     },
     {
@@ -1435,6 +1438,30 @@
       ]
     },
     {
+      "id": "critique-ia",
+      "label": "Regard critique",
+      "title": "IA : une vision critique et nuancée",
+      "description": "Explorez les limites et les paradoxes de l'intelligence artificielle à travers une analyse critique des enjeux de l'authenticité, de l'intelligence perçue et de la création visuelle.",
+      "intro": "Au-delà des promesses, l'IA soulève des questions fondamentales. Cette sélection vous invite à un regard critique sur ses capacités réelles, de la notion d'intelligence à la fiabilité de ses créations. Comprendre ses limites actuelles est essentiel pour naviguer avec discernement dans le paysage technologique.",
+      "articleCount": 12,
+      "firstPub": "2026-03-02T20:19:58.000Z",
+      "lastPub": "2026-12-18T20:35:14.000Z",
+      "articleSlugs": [
+        "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
+        "2026-03-12-estherium-les-ia-peuvent-elles-vraiment-etre-considerees-comme-stupide",
+        "2026-05-03-estherium-les-limites-de-la-generation-dimages-par-ia-le-cas-des-mains",
+        "2026-08-04-unefille-ia-anthropic-accuse-davoir-detruit-des-livres-pour-entrainer-se",
+        "2026-09-10-estherium-lia-predit-lavenir-les-avancees-technologiques-a-venir",
+        "2026-10-08-unefille-ia-lia-peut-elle-estimer-le-qi-humain",
+        "2026-10-22-shubham-sharma-reinventer-les-applications-avec-lia-rea-promet-le-copier-co",
+        "2026-10-26-unefille-ia-ia-et-theories-du-complot-une-nouvelle-arme",
+        "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
+        "2026-11-10-shubham-sharma-lia-une-fausse-solution-qui-ralentit-votre-productivite",
+        "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n",
+        "2026-12-18-estherium-lerreur-potentielle-avec-gpt-astra-63"
+      ]
+    },
+    {
       "id": "regulation",
       "label": "Régulation & législation",
       "title": "IA : cadre légal et implications sociétales",
@@ -1479,29 +1506,6 @@
         "2026-08-13-unefille-ia-creez-des-livres-personnalises-pour-enfants-avec-lia",
         "2026-11-04-yassine-sdiri-grokbot-lia-qui-redefinit-les-interactions-en-2027",
         "2026-11-30-unefille-ia-google-cloud-propose-des-cours-gratuits-pour-maitriser-lia"
-      ]
-    },
-    {
-      "id": "critique-ia",
-      "label": "Regard critique",
-      "title": "IA : une vision critique et nuancée",
-      "description": "Explorez les limites et les paradoxes de l'intelligence artificielle à travers une analyse critique des enjeux de l'authenticité, de l'intelligence perçue et de la création visuelle.",
-      "intro": "Au-delà des promesses, l'IA soulève des questions fondamentales. Cette sélection vous invite à un regard critique sur ses capacités réelles, de la notion d'intelligence à la fiabilité de ses créations. Comprendre ses limites actuelles est essentiel pour naviguer avec discernement dans le paysage technologique.",
-      "articleCount": 11,
-      "firstPub": "2026-03-02T20:19:58.000Z",
-      "lastPub": "2026-12-02T21:19:05.000Z",
-      "articleSlugs": [
-        "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
-        "2026-03-12-estherium-les-ia-peuvent-elles-vraiment-etre-considerees-comme-stupide",
-        "2026-05-03-estherium-les-limites-de-la-generation-dimages-par-ia-le-cas-des-mains",
-        "2026-08-04-unefille-ia-anthropic-accuse-davoir-detruit-des-livres-pour-entrainer-se",
-        "2026-09-10-estherium-lia-predit-lavenir-les-avancees-technologiques-a-venir",
-        "2026-10-08-unefille-ia-lia-peut-elle-estimer-le-qi-humain",
-        "2026-10-22-shubham-sharma-reinventer-les-applications-avec-lia-rea-promet-le-copier-co",
-        "2026-10-26-unefille-ia-ia-et-theories-du-complot-une-nouvelle-arme",
-        "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
-        "2026-11-10-shubham-sharma-lia-une-fausse-solution-qui-ralentit-votre-productivite",
-        "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n"
       ]
     },
     {
