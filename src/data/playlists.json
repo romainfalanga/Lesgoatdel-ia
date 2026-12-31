@@ -196,9 +196,9 @@
       "title": "Claude",
       "description": "",
       "intro": "",
-      "articleCount": 106,
+      "articleCount": 107,
       "firstPub": "2026-03-01T14:46:10.000Z",
-      "lastPub": "2026-12-28T17:51:57.000Z",
+      "lastPub": "2026-12-30T21:32:37.000Z",
       "articleSlugs": [
         "2026-03-01-unefille-ia-lia-dans-le-monde-une-adoption-encore-limitee",
         "2026-03-05-unefille-ia-transition-vers-claude-une-alternative-pour-les-utilisateurs",
@@ -305,7 +305,8 @@
         "2026-12-23-shubham-sharma-comment-preserver-les-performances-de-claude-face-a-sa-fenet",
         "2026-12-23-unefille-ia-anthropic-une-vague-de-desabonnements-suite-a-une-annonce-su",
         "2026-12-27-unefille-ia-deux-ia-testent-leur-capacite-a-decrypter-une-ecriture-manus",
-        "2026-12-28-unefille-ia-decouvrez-4-plugins-gratuits-pour-enrichir-claude"
+        "2026-12-28-unefille-ia-decouvrez-4-plugins-gratuits-pour-enrichir-claude",
+        "2026-12-30-unefille-ia-ia-et-futur-lurgence-de-la-colere-face-aux-risques-emergents"
       ]
     },
     {
@@ -527,9 +528,9 @@
       "title": "Éthique & sécurité",
       "description": "",
       "intro": "",
-      "articleCount": 71,
+      "articleCount": 72,
       "firstPub": "2026-03-01T20:47:01.000Z",
-      "lastPub": "2026-12-23T21:56:57.000Z",
+      "lastPub": "2026-12-30T21:32:37.000Z",
       "articleSlugs": [
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
         "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
@@ -601,7 +602,8 @@
         "2026-12-09-shubham-sharma-muse-de-meta-lagent-ia-qui-vous-connait-deja",
         "2026-12-12-unefille-ia-legislation-ia-identite-verifiee-et-modeles-puissants-sous-s",
         "2026-12-19-unefille-ia-gpt-63-astra-lia-capable-de-reconstituer-des-documents-effac",
-        "2026-12-23-unefille-ia-anthropic-une-vague-de-desabonnements-suite-a-une-annonce-su"
+        "2026-12-23-unefille-ia-anthropic-une-vague-de-desabonnements-suite-a-une-annonce-su",
+        "2026-12-30-unefille-ia-ia-et-futur-lurgence-de-la-colere-face-aux-risques-emergents"
       ]
     },
     {
@@ -1341,9 +1343,9 @@
       "title": "IA et Emploi : Mutations et Avenir du Travail",
       "description": "Explorez comment l'intelligence artificielle redéfinit le marché du travail, de l'automatisation des tâches à la création de nouveaux profils professionnels.",
       "intro": "L'intelligence artificielle transforme le monde du travail à une vitesse inédite. Cette sélection d'articles décrypte les impacts concrets de l'IA sur l'emploi, de l'automatisation des processus à la redéfinition des compétences requises. Découvrez comment anticiper ces changements pour naviguer dans le futur du travail.",
-      "articleCount": 16,
+      "articleCount": 17,
       "firstPub": "2026-03-01T20:47:01.000Z",
-      "lastPub": "2026-11-27T17:01:35.000Z",
+      "lastPub": "2026-12-30T21:32:37.000Z",
       "articleSlugs": [
         "2026-03-01-estherium-lecriture-humaine-face-a-lessor-de-lia-sur-internet",
         "2026-03-09-unefille-ia-ia-et-emploi-limpact-reel-sur-le-marche-du-travail",
@@ -1360,7 +1362,8 @@
         "2026-10-30-unefille-ia-ameliorez-votre-cv-avec-une-ia-simulant-un-panel-de-recrutem",
         "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
         "2026-11-08-yassine-sdiri-lia-pour-tous-un-parcours-dapprentissage-accelere",
-        "2026-11-27-unefille-ia-lexplosion-de-lia-une-presentation-de-la-superintelligence"
+        "2026-11-27-unefille-ia-lexplosion-de-lia-une-presentation-de-la-superintelligence",
+        "2026-12-30-unefille-ia-ia-et-futur-lurgence-de-la-colere-face-aux-risques-emergents"
       ]
     },
     {
@@ -1419,6 +1422,32 @@
       ]
     },
     {
+      "id": "critique-ia",
+      "label": "Regard critique",
+      "title": "IA : une vision critique et nuancée",
+      "description": "Explorez les limites et les paradoxes de l'intelligence artificielle à travers une analyse critique des enjeux de l'authenticité, de l'intelligence perçue et de la création visuelle.",
+      "intro": "Au-delà des promesses, l'IA soulève des questions fondamentales. Cette sélection vous invite à un regard critique sur ses capacités réelles, de la notion d'intelligence à la fiabilité de ses créations. Comprendre ses limites actuelles est essentiel pour naviguer avec discernement dans le paysage technologique.",
+      "articleCount": 14,
+      "firstPub": "2026-03-02T20:19:58.000Z",
+      "lastPub": "2026-12-30T21:32:37.000Z",
+      "articleSlugs": [
+        "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
+        "2026-03-12-estherium-les-ia-peuvent-elles-vraiment-etre-considerees-comme-stupide",
+        "2026-05-03-estherium-les-limites-de-la-generation-dimages-par-ia-le-cas-des-mains",
+        "2026-08-04-unefille-ia-anthropic-accuse-davoir-detruit-des-livres-pour-entrainer-se",
+        "2026-09-10-estherium-lia-predit-lavenir-les-avancees-technologiques-a-venir",
+        "2026-10-08-unefille-ia-lia-peut-elle-estimer-le-qi-humain",
+        "2026-10-22-shubham-sharma-reinventer-les-applications-avec-lia-rea-promet-le-copier-co",
+        "2026-10-26-unefille-ia-ia-et-theories-du-complot-une-nouvelle-arme",
+        "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
+        "2026-11-10-shubham-sharma-lia-une-fausse-solution-qui-ralentit-votre-productivite",
+        "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n",
+        "2026-12-18-estherium-lerreur-potentielle-avec-gpt-astra-63",
+        "2026-12-27-estherium-les-premieres-images-dun-mariage-entre-ia-revelent-les-possi",
+        "2026-12-30-unefille-ia-ia-et-futur-lurgence-de-la-colere-face-aux-risques-emergents"
+      ]
+    },
+    {
       "id": "gouvernement-geopolitique",
       "label": "Géopolitique IA",
       "title": "IA et enjeux géopolitiques : pouvoir, éthique et souveraineté",
@@ -1466,31 +1495,6 @@
         "2026-10-18-yassine-sdiri-lia-peut-elle-creer-une-ia-plus-performante",
         "2026-10-26-unefille-ia-ia-et-theories-du-complot-une-nouvelle-arme",
         "2026-11-27-unefille-ia-lexplosion-de-lia-une-presentation-de-la-superintelligence"
-      ]
-    },
-    {
-      "id": "critique-ia",
-      "label": "Regard critique",
-      "title": "IA : une vision critique et nuancée",
-      "description": "Explorez les limites et les paradoxes de l'intelligence artificielle à travers une analyse critique des enjeux de l'authenticité, de l'intelligence perçue et de la création visuelle.",
-      "intro": "Au-delà des promesses, l'IA soulève des questions fondamentales. Cette sélection vous invite à un regard critique sur ses capacités réelles, de la notion d'intelligence à la fiabilité de ses créations. Comprendre ses limites actuelles est essentiel pour naviguer avec discernement dans le paysage technologique.",
-      "articleCount": 13,
-      "firstPub": "2026-03-02T20:19:58.000Z",
-      "lastPub": "2026-12-27T21:38:42.000Z",
-      "articleSlugs": [
-        "2026-03-02-estherium-lauthenticite-a-lere-de-lia-un-defi-permanent",
-        "2026-03-12-estherium-les-ia-peuvent-elles-vraiment-etre-considerees-comme-stupide",
-        "2026-05-03-estherium-les-limites-de-la-generation-dimages-par-ia-le-cas-des-mains",
-        "2026-08-04-unefille-ia-anthropic-accuse-davoir-detruit-des-livres-pour-entrainer-se",
-        "2026-09-10-estherium-lia-predit-lavenir-les-avancees-technologiques-a-venir",
-        "2026-10-08-unefille-ia-lia-peut-elle-estimer-le-qi-humain",
-        "2026-10-22-shubham-sharma-reinventer-les-applications-avec-lia-rea-promet-le-copier-co",
-        "2026-10-26-unefille-ia-ia-et-theories-du-complot-une-nouvelle-arme",
-        "2026-11-02-yassine-sdiri-les-dangers-de-lia-une-analyse-critique",
-        "2026-11-10-shubham-sharma-lia-une-fausse-solution-qui-ralentit-votre-productivite",
-        "2026-12-02-estherium-interaction-homme-ia-quand-les-intelligences-artificielles-n",
-        "2026-12-18-estherium-lerreur-potentielle-avec-gpt-astra-63",
-        "2026-12-27-estherium-les-premieres-images-dun-mariage-entre-ia-revelent-les-possi"
       ]
     },
     {
